@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Deutschland Unlimited – DU</title>
+<rect width="128" height="128" rx="18" fill="#12161b"/>
+<path d="M22 30h32l14 14-9 40-12 11H9zm12 15-7 35h13l6-6 5-24-5-5z" fill="#faf7f1" fill-rule="evenodd"/>
+<path d="M75 30h17L81 79h18L110 30h16l-13 57-10 8H74L63 83z" fill="#faf7f1"/>
+<path d="M13 100h100v5H13z" fill="#050505"/>
+<path d="M13 105h100v5H13z" fill="#db002a"/>
+<path d="M13 110h100v5H13z" fill="#f5b817"/>
+</svg>
