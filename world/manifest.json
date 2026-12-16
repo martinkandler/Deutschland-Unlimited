@@ -1,6 +1,6 @@
 {
   "worldId": "du-test-dresden",
-  "worldVersion": "0.0.4",
+  "worldVersion": "0.0.5",
   "coordinateSystem": "local Cartesian, metres, X east, Z north, Y up",
   "georeference": null,
   "source": "original deterministic procedural test environment",
