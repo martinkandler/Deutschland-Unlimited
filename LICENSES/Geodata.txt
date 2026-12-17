@@ -17,3 +17,9 @@ Transformation tool: tools/import-geodata.py, Python 3, GDAL/OGR/OSR and Numpy.
 Game code and 3D assets are separate from the ODbL databases.
 Original Natural Earth GeoJSON SHA256: 3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb
 Clipped OSM snapshot SHA256: 769cb8d7835d2a0cfca58743de9bb10cd82d798db0b7194d6d5ed78b67ee9e08
+
+Deutschland Unlimited 0.1.0 – routing
+world/geo/routes.json is the ordered geometry of connected-road-graph.json, under the same ODbL 1.0 terms. © OpenStreetMap contributors.
+The complete graph is included in world/geo/odbl-source.zip. The geometry-only export can be reproduced with tools/roads.mjs in the source package.
+
+0.2.0 – streets.json is a selection of smoothed street circuits derived from the OSM road graph, licensed under ODbL 1.0. See world/geo/odbl-source.zip for data and tools/districts.ts.
